@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Forecast</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Weather Forecast</h1>
+            <p>Check the current weather conditions for any city</p>
+        </header>
+        
+        <div class="search-box">
+            <input type="text" placeholder="Enter city name" id="search-input">
+            <button id="search-btn">Search</button>
+        </div>
+        
+        <div class="weather-container hidden" id="weather-container">
+            <div class="weather-icon" id="weather-icon"></div>
+            <div class="temperature" id="temperature">--°C</div>
+            <div class="city-name" id="city-name">City Name</div>
+            
+            <div class="details">
+                <div class="col">
+                    <img src="https://cdn-icons-png.flaticon.com/512/219/219816.png" alt="humidity">
+                    <div>
+                        <p id="humidity">--%</p>
+                        <p>Humidity</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <img src="https://cdn-icons-png.flaticon.com/512/172/172922.png" alt="wind">
+                    <div>
+                        <p id="wind-speed">-- km/h</p>
+                        <p>Wind Speed</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <img src="https://cdn-icons-png.flaticon.com/512/4148/4148460.png" alt="pressure">
+                    <div>
+                        <p id="pressure">-- hPa</p>
+                        <p>Pressure</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <img src="https://cdn-icons-png.flaticon.com/512/4148/4148461.png" alt="feels-like">
+                    <div>
+                        <p id="feels-like">--°C</p>
+                        <p>Feels Like</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <img src="https://cdn-icons-png.flaticon.com/512/4148/4148462.png" alt="visibility">
+                    <div>
+                        <p id="visibility">-- km</p>
+                        <p>Visibility</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="error-message hidden" id="error-message">
+            City not found. Please try again with a valid city name.
+        </div>
+        
+        <footer>
+            <p>Created by ❤️ | Saqib Ayaz</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
